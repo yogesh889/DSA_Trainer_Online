@@ -1,5 +1,7 @@
 | Title | Company | Location | Posted | Link | First seen |
 | --- | --- | --- | --- | --- | --- |
+| Technical Trainer - Navodaya Institute of Technology | Navodaya Education Trust | Raichur, Karnataka, India | 1 day ago | [link](https://in.linkedin.com/jobs/view/technical-trainer-navodaya-institute-of-technology-at-navodaya-education-trust-4504644433) | 2026-12-24T12:28:40Z |
+| Mathematics Specialist | Newton School of Technology | Sonipat, Haryana, India | 6 days ago | [link](https://in.linkedin.com/jobs/view/mathematics-specialist-at-newton-school-of-technology-4502429018) | 2026-12-24T12:28:40Z |
 | Data Analytics Trainer | WsCube Tech | Indore, Madhya Pradesh, India | 1 day ago | [link](https://in.linkedin.com/jobs/view/data-analytics-trainer-at-wscube-tech-4504441946) | 2026-12-24T00:22:23Z |
 | Assistant Professor - CSE | Raisoni Education | Nagpur, Maharashtra, India | 2 days ago | [link](https://in.linkedin.com/jobs/view/assistant-professor-cse-at-raisoni-education-4502861141) | 2026-12-24T00:22:23Z |
 | Senior AiDLC Full-Stack Developer Coach ( Hyderabad) | RDSolutions India | Hyderabad, Telangana, India | 2 days ago | [link](https://in.linkedin.com/jobs/view/senior-aidlc-full-stack-developer-coach-hyderabad-at-rdsolutions-india-4504043067) | 2026-12-22T20:51:57Z |
@@ -12,7 +14,7 @@
 | SDE 2 + Jr Instructor - DSA | Newton School | Sonipat, Haryana, India | 1 week ago | [link](https://in.linkedin.com/jobs/view/sde-2-%2B-jr-instructor-dsa-at-newton-school-4502677022) | 2026-12-19T10:52:32Z |
 | Data Science Mentor | FACE Prep | Coimbatore, Tamil Nadu, India | 2 days ago | [link](https://in.linkedin.com/jobs/view/data-science-mentor-at-face-prep-4503937294) | 2026-12-19T10:52:32Z |
 | Assistant Professor | K K Wagh Institute of Engineering Education and Research | Greater Nashik Area | 1 week ago | [link](https://in.linkedin.com/jobs/view/assistant-professor-at-k-k-wagh-institute-of-engineering-education-and-research-4499948747) | 2026-12-19T10:52:32Z |
-| DSA Mentor | Polaris School of Technology | Bengaluru, Karnataka, India | 6 days ago | [link](https://in.linkedin.com/jobs/view/dsa-mentor-at-polaris-school-of-technology-4502346284) | 2026-12-18T16:14:55Z |
+| DSA Mentor | Polaris School of Technology | Bengaluru, Karnataka, India | 1 week ago | [link](https://in.linkedin.com/jobs/view/dsa-mentor-at-polaris-school-of-technology-4502346284) | 2026-12-18T16:14:55Z |
 | Competitive Programming Trainer | K.R. Mangalam University | Gurugram, Haryana, India | 3 days ago | [link](https://in.linkedin.com/jobs/view/competitive-programming-trainer-at-k-r-mangalam-university-4502338223) | 2026-12-18T16:14:55Z |
 | Data Science Faculty | FACE Prep | Coimbatore, Tamil Nadu, India | 1 day ago | [link](https://in.linkedin.com/jobs/view/data-science-faculty-at-face-prep-4502357347) | 2026-12-18T16:14:55Z |
 | Data Structures & Algorithms (DSA) Trainer | StackNoble | Chandigarh, India | 2 days ago | [link](https://in.linkedin.com/jobs/view/data-structures-algorithms-dsa-trainer-at-stacknoble-4502151060) | 2026-12-17T19:45:08Z |
@@ -28,7 +30,7 @@
 | IT Faculty & Student Counsellor | Skill College | Rajkot, Gujarat, India | 1 week ago | [link](https://in.linkedin.com/jobs/view/it-faculty-student-counsellor-at-skill-college-4499943672) | 2026-12-15T19:32:13Z |
 | Assistant Professor / Trainer | Prestige Institute of Engineering Management & Research (PIEMR) | Indore, Madhya Pradesh, India | 1 week ago | [link](https://in.linkedin.com/jobs/view/assistant-professor-trainer-at-prestige-institute-of-engineering-management-research-piemr-4499575348) | 2026-12-14T22:40:34Z |
 | Quant Faculty - Mathematics -- Salary upto 10 LPA | Profession Makers Recruitment Consultants | Bangalore Urban, Karnataka, India | 1 week ago | [link](https://in.linkedin.com/jobs/view/quant-faculty-mathematics-salary-upto-10-lpa-at-profession-makers-recruitment-consultants-4501722200) | 2026-12-14T22:40:34Z |
-| IT Faculty & Student Counsellor | Skill College | Rajkot, Gujarat, India | 1 day ago | [link](https://in.linkedin.com/jobs/view/it-faculty-student-counsellor-at-skill-college-4500111463) | 2026-12-13T05:58:06Z |
+| IT Faculty & Student Counsellor | Skill College | Rajkot, Gujarat, India | 1 week ago | [link](https://in.linkedin.com/jobs/view/it-faculty-student-counsellor-at-skill-college-4500111463) | 2026-12-13T05:58:06Z |
 | Assistant Professor (Computer Science and Engineering – | Profession Makers Recruitment Consultants | Karjat, Maharashtra, India | 1 week ago | [link](https://in.linkedin.com/jobs/view/assistant-professor-computer-science-and-engineering-%E2%80%93-at-profession-makers-recruitment-consultants-4499456171) | 2026-12-13T05:58:06Z |
 | Assitant Professor | Saveetha School of Management | Chennai, Tamil Nadu, India | 2 weeks ago | [link](https://in.linkedin.com/jobs/view/assitant-professor-at-saveetha-school-of-management-4499316789) | 2026-12-13T05:58:06Z |
 | IT Faculty & Student Counsellor | Skill College | Rajkot, Gujarat, India | 1 day ago | [link](https://in.linkedin.com/jobs/view/it-faculty-student-counsellor-at-skill-college-4499118632) | 2026-12-12T14:48:50Z |
